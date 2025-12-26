@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ibrohim Kalandarov - Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">IK</div>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#" onclick="showPage('home')" class="active"
+              >🏠 Bosh sahifa</a
+            >
+          </li>
+          <li><a href="#" onclick="showPage('about')">👤 Men haqimda</a></li>
+          <li><a href="#" onclick="showPage('projects')">💼 Loyihalar</a></li>
+        </ul>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+      </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home" class="page home-page active">
+      <div class="home-container">
+        <div class="home-content">
+          <h1 class="home-title">
+            Salom! Men
+            <span class="gradient-text">Ibrohim Kalandarov</span>
+          </h1>
+          <p class="home-subtitle">Web Dasturchi | Frontend Developer</p>
+          <p class="home-description">
+            Zamonaviy va interaktiv veb-ilovalar yaratishga ishtiyoqli
+            dasturchi. Har bir loyiha uchun innovatsion yechimlar topaman.
+          </p>
+          <div class="button-group">
+            <button class="btn-primary" onclick="showPage('projects')">
+              Loyihalarni ko'rish →
+            </button>
+            <button class="btn-secondary" onclick="showPage('about')">
+              Men haqimda
+            </button>
+          </div>
+          <div class="social-links">
+            <a href="">📧</a>
+            <a href="#">💼</a>
+            <a href="#">🔗</a>
+          </div>
+        </div>
+        <div class="home-image">
+          <div class="glow-effect"></div>
+          <img
+            src="/images/profile-photo.png"
+            alt="Profile photo"
+            style="width: 100%; border-radius: 1rem; margin-bottom: 1rem"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page about-page">
+      <div class="about-container">
+        <h2 class="page-title">Men haqimda</h2>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3 class="card-title">👤 Shaxsiy ma'lumotlar</h3>
+            <div class="card-content">
+              <p class="info-item">
+                <span class="info-label">Ism:</span> Ibrohim Kalandarov
+              </p>
+              <p class="info-item">
+                <span class="info-label">Kasb:</span> Web Dasturchi
+              </p>
+              <p class="info-item">
+                <span class="info-label">Joylashuv:</span> O'zbekiston, Toshkent
+              </p>
+              <p class="info-item">
+                <span class="info-label">Til:</span> O'zbek, Rus, Ingliz
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">💻 Texnologiyalar</h3>
+            <div class="tech-tags">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">HTML/CSS</span>
+              <span class="tech-tag">Tailwind</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Git</span>
+              <span class="tech-tag">UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Qiziqishlar</h3>
+          <div class="interests-grid">
+            <div class="interest-card">
+              <h4 class="interest-title">Dasturlash</h4>
+              <p class="interest-desc">
+                Yangi texnologiyalarni o'rganish va innovatsion yechimlar
+                yaratish
+              </p>
+            </div>
+            <div class="interest-card">
+              <h4 class="interest-title">Dizayn</h4>
+              <p class="interest-desc">
+                Chiroyli va funksional interfeys dizaynlarini ishlab chiqish
+              </p>
+            </div>
+            <div class="interest-card">
+              <h4 class="interest-title">O'qish</h4>
+              <p class="interest-desc">
+                Texnologiya va dasturlash bo'yicha kitoblar o'qish
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="goal-card">
+          <h3 class="goal-title">Mening maqsadim</h3>
+          <p class="goal-text">
+            Har bir loyihani foydalanuvchilar uchun qulay, zamonaviy va samarali
+            qilish. Texnologiya orqali odamlarning hayotini osonlashtirish va
+            yangi imkoniyatlar yaratish.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projects Page -->
+    <div id="projects" class="page projects-page">
+      <div class="projects-container">
+        <h2 class="page-title">Mening loyihalarim</h2>
+        <p class="projects-subtitle">Zamonaviy veb-ilovalar va interfeylar</p>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <div
+              class="project-image"
+              style="
+                background: linear-gradient(to bottom right, #ec4899, #f43f5e);
+              "
+            >
+              <div class="project-overlay"></div>
+              <div class="project-icon">💻</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">E-commerce Platform</h3>
+              <p class="project-desc">
+                Zamonaviy onlayn savdo platformasi. Foydalanuvchilar
+                mahsulotlarni osongina sotib olishlari mumkin.
+              </p>
+              <div class="project-tech">
+                <span class="project-tech-tag">React</span>
+                <span class="project-tech-tag">Node.js</span>
+                <span class="project-tech-tag">MongoDB</span>
+              </div>
+              <button class="project-btn">Batafsil ko'rish</button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div
+              class="project-image"
+              style="
+                background: linear-gradient(to bottom right, #06b6d4, #3b82f6);
+              "
+            >
+              <div class="project-overlay"></div>
+              <div class="project-icon">🎨</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-desc">
+                Shaxsiy portfolio sayti. Zamonaviy dizayn va interaktiv
+                animatsiyalar bilan.
+              </p>
+              <div class="project-tech">
+                <span class="project-tech-tag">React</span>
+                <span class="project-tech-tag">Tailwind</span>
+                <span class="project-tech-tag">Framer</span>
+              </div>
+              <button class="project-btn">Batafsil ko'rish</button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div
+              class="project-image"
+              style="
+                background: linear-gradient(to bottom right, #a855f7, #6366f1);
+              "
+            >
+              <div class="project-overlay"></div>
+              <div class="project-icon">✅</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Task Manager App</h3>
+              <p class="project-desc">
+                Vazifalarni boshqarish ilovasi. Produktivlikni oshirish uchun
+                mo'ljallangan.
+              </p>
+              <div class="project-tech">
+                <span class="project-tech-tag">React</span>
+                <span class="project-tech-tag">Firebase</span>
+                <span class="project-tech-tag">Material UI</span>
+              </div>
+              <button class="project-btn">Batafsil ko'rish</button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div
+              class="project-image"
+              style="
+                background: linear-gradient(to bottom right, #f97316, #eab308);
+              "
+            >
+              <div class="project-overlay"></div>
+              <div class="project-icon">🌤️</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Weather Dashboard</h3>
+              <p class="project-desc">
+                Ob-havo ma'lumotlarini ko'rsatuvchi dashboard. Real-time
+                ma'lumotlar bilan.
+              </p>
+              <div class="project-tech">
+                <span class="project-tech-tag">JavaScript</span>
+                <span class="project-tech-tag">API</span>
+                <span class="project-tech-tag">CSS3</span>
+              </div>
+              <button class="project-btn">Batafsil ko'rish</button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div
+              class="project-image"
+              style="
+                background: linear-gradient(to bottom right, #10b981, #059669);
+              "
+            >
+              <div class="project-overlay"></div>
+              <div class="project-icon">👥</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Social Media Clone</h3>
+              <p class="project-desc">
+                Ijtimoiy tarmoq kloni. Foydalanuvchilar o'rtasida muloqot
+                imkoniyati.
+              </p>
+              <div class="project-tech">
+                <span class="project-tech-tag">React</span>
+                <span class="project-tech-tag">Express</span>
+                <span class="project-tech-tag">PostgreSQL</span>
+              </div>
+              <button class="project-btn">Batafsil ko'rish</button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div
+              class="project-image"
+              style="
+                background: linear-gradient(to bottom right, #8b5cf6, #a855f7);
+              "
+            >
+              <div class="project-overlay"></div>
+              <div class="project-icon">📝</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Blog Platform</h3>
+              <p class="project-desc">
+                Zamonaviy blog platformasi. SEO-optimallashtirilgan va tez
+                yuklanadigan.
+              </p>
+              <div class="project-tech">
+                <span class="project-tech-tag">Next.js</span>
+                <span class="project-tech-tag">Tailwind</span>
+                <span class="project-tech-tag">Markdown</span>
+              </div>
+              <button class="project-btn">Batafsil ko'rish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Page navigation
+      function showPage(pageName) {
+        // Hide all pages
+        const pages = document.querySelectorAll(".page");
+        pages.forEach((page) => page.classList.remove("active"));
+
+        // Show selected page
+        document.getElementById(pageName).classList.add("active");
+
+        // Update active nav link
+        const navLinks = document.querySelectorAll(".nav-links a");
+        navLinks.forEach((link) => link.classList.remove("active"));
+        event.target.classList.add("active");
+
+        // Close mobile menu
+        document.getElementById("navLinks").classList.remove("active");
+
+        // Scroll to top
+        window.scrollTo(0, 0);
+      }
+
+      // Mobile menu toggle
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+
+      // Close mobile menu when clicking outside
+      document.addEventListener("click", function (event) {
+        const nav = document.querySelector(".nav-container");
+        const menu = document.getElementById("navLinks");
+
+        if (!nav.contains(event.target) && menu.classList.contains("active")) {
+          menu.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>
